@@ -19,8 +19,8 @@ Some texts can be rough and have a lot of typos. I will be glad if you'll correc
 
 ***
 
-* [France](France.md)
-* [Spain](Spain.md)
+* [France](France)
+* [Spain](Spain)
 
 
 
